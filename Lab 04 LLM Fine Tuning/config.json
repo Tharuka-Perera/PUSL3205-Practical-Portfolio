@@ -1,0 +1,16 @@
+{
+  "model_name": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "use_4bit": false,
+  "train_file": "data/train.jsonl",
+  "eval_file": "data/eval.jsonl",
+  "output_dir": "outputs/adapter",
+  "max_length": 512,
+  "epochs": 3,
+  "learning_rate": 0.0002,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "seed": 42
+}
